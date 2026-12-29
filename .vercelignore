@@ -1,0 +1,9 @@
+.env.local
+.env
+.env.*
+!.env.example
+data/runtime-store.json
+.next/
+node_modules/
+*.tsbuildinfo
+*.log

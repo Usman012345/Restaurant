@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" fill="none">
+  <defs>
+    <radialGradient id="g2" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#EDA85C" stop-opacity="0.3" />
+      <stop offset="55%" stop-color="#291B10" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0D0D0D" stop-opacity="1" />
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="800" fill="#0D0D0D" />
+  <rect width="1400" height="800" fill="url(#g2)" />
+  <rect x="60" y="60" width="1280" height="680" rx="28" stroke="#D49653" stroke-opacity="0.28" stroke-width="1.5" />
+  <g transform="translate(700 410)" stroke="#D49653" stroke-width="2" fill="none">
+    <ellipse cx="-260" cy="30" rx="115" ry="42" fill="#2A1B10" />
+    <path d="M-360 30 C-360 -45 -160 -45 -160 30" fill="#D49653" fill-opacity="0.16" />
+    <ellipse cx="0" cy="10" rx="145" ry="52" fill="#2A1B10" />
+    <path d="M-125 10 C-125 -85 125 -85 125 10" fill="#EDA85C" fill-opacity="0.22" />
+    <circle cx="0" cy="-76" r="10" fill="#EDA85C" />
+    <ellipse cx="260" cy="30" rx="115" ry="42" fill="#2A1B10" />
+    <path d="M160 30 C160 -45 360 -45 360 30" fill="#D49653" fill-opacity="0.16" />
+  </g>
+  <text x="700" y="680" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="6" fill="#D49653" fill-opacity="0.7">DASTARKHWAN BANQUET CATERING</text>
+</svg>

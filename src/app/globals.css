@@ -1,0 +1,346 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Gold */
+  --mercury-ui-brand-primary: #D49653;
+  --mercury-ui-brand-primary-rgb: 212 150 83;
+  --mercury-ui-brand-light: #EDA85C;
+  --mercury-ui-brand-light-rgb: 237 168 92;
+  --mercury-ui-brand-dark: #BA8449;
+  --mercury-ui-brand-dark-rgb: 186 132 73;
+  --mercury-ui-brand-accessible-over-primary: #1A1A1A;
+  --mercury-ui-brand-accessible-over-primary-rgb: 26 26 26;
+
+  /* Dark Marketing Surfaces */
+  --mercury-ui-bg-primary: #0D0D0D;
+  --mercury-ui-bg-primary-rgb: 13 13 13;
+  --mercury-ui-bg-tertiary: #1A1A1A;
+  --mercury-ui-bg-tertiary-rgb: 26 26 26;
+  --mercury-ui-bg-secondary: #4D4D4D;
+  --mercury-ui-bg-secondary-rgb: 77 77 77;
+  --mercury-ui-bg-overlay: #373737;
+  --mercury-ui-bg-overlay-rgb: 55 55 55;
+  --mercury-ui-bg-blur-dark: #1E1F20;
+  --mercury-ui-bg-blur-dark-rgb: 30 31 32;
+
+  /* Light Ordering App Surfaces (/menu/*) */
+  --mercury-ui-light-bg-primary: #FFFFFF;
+  --mercury-ui-light-bg-subtle: #F3F4F6;
+  --mercury-ui-light-bg-pill: #F5F5F5;
+  --mercury-ui-light-text-primary: #0D0D0D;
+
+  /* Text & Borders */
+  --mercury-ui-text-primary: #FFFFFF;
+  --mercury-ui-text-secondary: #D6D6D6;
+  --mercury-ui-text-placeholder: #AAAAAA;
+  --mercury-ui-border-input: #707070;
+  --mercury-ui-border-input-focused: #D6D6D6;
+  --mercury-ui-divider: #4D4D4D;
+  --mercury-ui-popover: #4D4D4D;
+
+  /* Semantic */
+  --mercury-ui-success: #39C769;
+  --mercury-ui-warning: #FFA166;
+  --mercury-ui-danger: #FF4750;
+  --mercury-ui-info: #81B3F9;
+
+  /* Radii & Shadows */
+  --mercury-ui-radius-full: 9999px;
+  --mercury-ui-radius-large: 2rem;
+  --mercury-ui-radius-medium: 1.5rem;
+  --mercury-ui-radius-small: 1rem;
+  --mercury-ui-radius-control: 0.625rem;
+  --mercury-ui-shadow-control: 0px 0px 0px 1px #FFFFFF26, 0px 0px 0px 1px #FFFFFF1A;
+  --mercury-ui-shadow-popover: 0 2px 8px 0 rgba(0, 0, 0, 0.15);
+
+  /* Typography */
+  --mercury-ui-font-display: var(--font-antic-didone), "Antic Didone", Georgia, serif;
+  --mercury-ui-font-sans: var(--font-geist-sans), "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@theme inline {
+  --color-mercury-ui-brand-primary: var(--mercury-ui-brand-primary);
+  --color-mercury-ui-brand-light: var(--mercury-ui-brand-light);
+  --color-mercury-ui-brand-dark: var(--mercury-ui-brand-dark);
+  --color-mercury-ui-brand-accessible-over-primary: var(--mercury-ui-brand-accessible-over-primary);
+  --color-mercury-ui-primary: var(--mercury-ui-bg-primary);
+  --color-mercury-ui-tertiary: var(--mercury-ui-bg-tertiary);
+  --color-mercury-ui-secondary: var(--mercury-ui-bg-secondary);
+  --color-mercury-ui-overlay: var(--mercury-ui-bg-overlay);
+  --color-mercury-ui-blur-dark: var(--mercury-ui-bg-blur-dark);
+  --color-mercury-ui-text-primary: var(--mercury-ui-text-primary);
+  --color-mercury-ui-text-secondary: var(--mercury-ui-text-secondary);
+  --color-mercury-ui-text-placeholder: var(--mercury-ui-text-placeholder);
+  --color-mercury-ui-border-input: var(--mercury-ui-border-input);
+  --color-mercury-ui-border-input-focused: var(--mercury-ui-border-input-focused);
+  --color-mercury-ui-divider: var(--mercury-ui-divider);
+  --color-mercury-ui-success: var(--mercury-ui-success);
+  --color-mercury-ui-warning: var(--mercury-ui-warning);
+  --color-mercury-ui-danger: var(--mercury-ui-danger);
+  --color-mercury-ui-info: var(--mercury-ui-info);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--mercury-ui-bg-primary);
+    color: var(--mercury-ui-text-primary);
+    font-family: var(--mercury-ui-font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--mercury-ui-bg-primary);
+    color: var(--mercury-ui-text-primary);
+    font-family: var(--mercury-ui-font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Layout Container */
+.max-w-section-content {
+  max-width: 1312px;
+}
+
+/* Display & Title Typography Scale (Antic Didone 400) */
+.font-display {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+}
+
+.font-body {
+  font-family: var(--mercury-ui-font-sans);
+}
+
+.title-5xl {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 4.375rem;
+  line-height: 5.25rem;
+}
+
+.title-4xl {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 3.5rem;
+  line-height: 3.875rem;
+}
+
+.title-3xl {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 2.5rem;
+  line-height: 3.125rem;
+}
+
+.title-2xl {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 1.75rem;
+  line-height: 2.1875rem;
+}
+
+.title-xl {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 1.375rem;
+  line-height: 1.75rem;
+}
+
+.title-lg {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1.625rem;
+}
+
+.title-md {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+}
+
+.title-sm {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.375rem;
+}
+
+.title-xs {
+  font-family: var(--mercury-ui-font-display);
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+/* Hero Scrim Utilities */
+.hero-scrim {
+  background: linear-gradient(rgb(0 0 0 / 0) 0, rgb(0 0 0 / 0.475) 190px);
+}
+
+@media (max-width: 767px) {
+  .hero-scrim {
+    background: linear-gradient(rgb(0 0 0 / 0) 0, rgb(0 0 0 / 0.56) 190px);
+  }
+}
+
+.hero-radial-scrim {
+  background: linear-gradient(
+    to bottom,
+    rgba(13, 13, 13, 0.35) 0%,
+    rgba(13, 13, 13, 0.15) 40%,
+    rgba(13, 13, 13, 0.72) 100%
+  );
+}
+
+/* Mercury Control Surfaces */
+.mercury-control-ring {
+  box-shadow: var(--mercury-ui-shadow-control);
+}
+
+.mercury-popover-shadow {
+  box-shadow: var(--mercury-ui-shadow-popover);
+}
+
+/* Scrollbar Hiding Helpers */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Featured Rail Edge Fades */
+.featured-rail {
+  position: relative;
+}
+
+.featured-rail-fade-left {
+  background: linear-gradient(90deg, var(--mercury-ui-bg-primary) 0%, rgba(13, 13, 13, 0) 100%);
+}
+
+.featured-rail-fade-left-visible {
+  animation: featured-rail-show-left-fade 0.25s ease forwards;
+}
+
+.featured-rail-fade-right {
+  background: linear-gradient(270deg, var(--mercury-ui-bg-primary) 0%, rgba(13, 13, 13, 0) 100%);
+}
+
+.featured-rail-fade-right-hidden {
+  animation: featured-rail-hide-right-fade 0.25s ease forwards;
+}
+
+/* Animation Utility Classes */
+.animate-spin-and-shift:hover {
+  animation: spinAndShift 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-dropdown-pop {
+  transform-origin: top center;
+  animation: dropdown-pop 0.16s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-silk-dialog-enter {
+  animation: silkDialogDesktopEnter 0.2s ease-out forwards;
+}
+
+.animate-silk-sheet-up {
+  animation: silkSheetSlideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@supports (animation-timeline: view()) {
+  .animate-hero-parallax {
+    animation: hero-parallax linear both;
+    animation-timeline: view();
+    animation-range: exit 0% exit 100%;
+  }
+}
+
+/* Exact Keyframes */
+@keyframes spinAndShift {
+  0% {
+    transform: rotateY(0) translateY(0);
+  }
+  10% {
+    transform: rotateY(0) translateY(6px) scale(1.1);
+  }
+  25% {
+    transform: rotateY(180deg) translateY(-10px) scale(1.15);
+  }
+  35% {
+    transform: rotateY(210deg) translateY(-7px) scale(1.15);
+  }
+  50% {
+    transform: rotateY(360deg) translateY(8px) scale(1.1);
+  }
+  65% {
+    transform: rotateY(360deg) translateY(0) scale(1);
+  }
+  to {
+    transform: rotateY(360deg) translateY(0);
+  }
+}
+
+@keyframes dropdown-pop {
+  0% {
+    opacity: 0;
+    transform: scaleY(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes silkDialogDesktopEnter {
+  0% {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes silkSheetSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes featured-rail-show-left-fade {
+  0% {
+    opacity: 0;
+  }
+  1%,
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes featured-rail-hide-right-fade {
+  0%,
+  99% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes hero-parallax {
+  to {
+    opacity: 0;
+    transform: translateY(30%);
+  }
+}

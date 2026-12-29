@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="mp" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#D49653" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#14110E" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#14110E" />
+  <rect width="800" height="600" fill="url(#mp)" />
+  <rect x="28" y="28" width="744" height="544" rx="22" stroke="#D49653" stroke-opacity="0.35" stroke-width="1.5" />
+  <g transform="translate(400 285)">
+    <ellipse cx="0" cy="10" rx="225" ry="125" fill="#231910" stroke="#D49653" stroke-width="2.5" />
+    <ellipse cx="0" cy="10" rx="198" ry="102" stroke="#EDA85C" stroke-opacity="0.4" stroke-dasharray="6 6" />
+    <circle cx="-85" cy="-15" r="46" fill="#8C3618" stroke="#EDA85C" stroke-width="2" />
+    <circle cx="85" cy="-15" r="46" fill="#D9A04E" stroke="#F4D3A1" stroke-width="2" />
+    <circle cx="0" cy="48" r="42" fill="#9E471E" stroke="#EDA85C" stroke-width="2" />
+    <circle cx="-118" cy="54" r="22" fill="#325D37" stroke="#7AC483" stroke-width="1.5" />
+    <circle cx="118" cy="54" r="22" fill="#E8DFCA" stroke="#D49653" stroke-width="1.5" />
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="5" fill="#EDA85C">FAMILY PLATTERS</text>
+</svg>

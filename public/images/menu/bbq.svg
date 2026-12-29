@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="mb" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#D96B27" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#14110E" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#14110E" />
+  <rect width="800" height="600" fill="url(#mb)" />
+  <rect x="28" y="28" width="744" height="544" rx="22" stroke="#D49653" stroke-opacity="0.35" stroke-width="1.5" />
+  <g transform="translate(400 285)">
+    <line x1="-185" y1="60" x2="185" y2="-65" stroke="#D49653" stroke-width="4" stroke-linecap="round" />
+    <line x1="-185" y1="-50" x2="185" y2="55" stroke="#EDA85C" stroke-width="4" stroke-linecap="round" />
+    <g fill="#9E471E" stroke="#EDA85C" stroke-width="1.8">
+      <rect x="-115" y="-54" width="44" height="28" rx="9" transform="rotate(15 -93 -40)" />
+      <rect x="-25" y="-28" width="48" height="30" rx="9" transform="rotate(15 -1 -13)" />
+      <rect x="65" y="-2" width="44" height="28" rx="9" transform="rotate(15 87 12)" />
+    </g>
+    <g fill="#B85C24" stroke="#F0BD78" stroke-width="1.8">
+      <rect x="-110" y="16" width="46" height="28" rx="9" transform="rotate(-18 -87 30)" />
+      <rect x="52" y="-38" width="46" height="28" rx="9" transform="rotate(-18 75 -24)" />
+    </g>
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="5" fill="#EDA85C">CHARCOAL BBQ &amp; TANDOOR</text>
+</svg>

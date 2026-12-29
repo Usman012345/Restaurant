@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="mc" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#39A86B" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#14110E" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#14110E" />
+  <rect width="800" height="600" fill="url(#mc)" />
+  <rect x="28" y="28" width="744" height="544" rx="22" stroke="#D49653" stroke-opacity="0.35" stroke-width="1.5" />
+  <g transform="translate(400 290)">
+    <path d="M-80 -85 L-60 95 C-58 110 58 110 60 95 L80 -85 Z" fill="#18241C" stroke="#D49653" stroke-width="2.5" />
+    <path d="M-72 -45 L-55 88 C-53 100 53 100 55 88 L72 -45 Z" fill="#3B9C63" fill-opacity="0.72" />
+    <ellipse cx="0" cy="-85" rx="80" ry="18" fill="#1F2E24" stroke="#EDA85C" stroke-width="2" />
+    <circle cx="58" cy="-82" r="24" fill="#9BD15E" stroke="#F4F1C1" stroke-width="3" />
+    <line x1="-22" y1="60" x2="26" y2="-135" stroke="#EDA85C" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="5" fill="#EDA85C">BOTANICAL COOLERS</text>
+</svg>

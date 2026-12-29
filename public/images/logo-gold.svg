@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none" role="img" aria-label="Shahi Darbar">
+  <g stroke="#D49653" stroke-width="1.6" fill="none">
+    <path d="M10 46 V24 C10 14 19 9 28 5 C37 9 46 14 46 24 V46 Z" />
+    <path d="M17 46 V27 C17 20 22 16 28 13 C34 16 39 20 39 27 V46" stroke-opacity="0.65" />
+    <circle cx="28" cy="25" r="3" fill="#EDA85C" stroke="none" />
+  </g>
+  <text x="60" y="31" font-family="Georgia, 'Times New Roman', serif" font-size="23" letter-spacing="3.2" fill="#D49653">SHAHI DARBAR</text>
+  <text x="62" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" letter-spacing="3.6" fill="#D6D6D6">LAHORE · EST. 1998</text>
+</svg>

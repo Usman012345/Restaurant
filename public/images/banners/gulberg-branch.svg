@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <radialGradient id="gb" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#D49653" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0D0D0D" stop-opacity="1" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0D0D0D" />
+  <rect width="1200" height="800" fill="url(#gb)" />
+  <g stroke="#D49653" stroke-opacity="0.48" stroke-width="2" fill="none">
+    <path d="M260 720 V300 C260 180 410 120 600 72 C790 120 940 180 940 300 V720 Z" />
+    <path d="M310 720 V320 C310 218 440 165 600 125 C760 165 890 218 890 320 V720" stroke-opacity="0.3" />
+  </g>
+  <text x="600" y="385" text-anchor="middle" font-family="Georgia, serif" font-size="44" letter-spacing="6" fill="#FFFFFF">GULBERG III</text>
+  <text x="600" y="432" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" letter-spacing="5" fill="#D49653">14-B MM ALAM ROAD · LAHORE</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="mbi" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#E0A14A" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#14110E" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#14110E" />
+  <rect width="800" height="600" fill="url(#mbi)" />
+  <rect x="28" y="28" width="744" height="544" rx="22" stroke="#D49653" stroke-opacity="0.35" stroke-width="1.5" />
+  <g transform="translate(400 295)">
+    <path d="M-150 0 C-150 92 150 92 150 0 Z" fill="#2A1D12" stroke="#D49653" stroke-width="2.5" />
+    <ellipse cx="0" cy="0" rx="150" ry="42" fill="#D49653" fill-opacity="0.28" stroke="#EDA85C" stroke-width="2" />
+    <path d="M-120 0 C-90 -72 90 -72 120 0 Z" fill="#D9A04E" fill-opacity="0.85" />
+    <path d="M-70 -14 C-40 -52 40 -52 70 -14" stroke="#FFF1D6" stroke-width="2.2" stroke-dasharray="6 7" stroke-linecap="round" />
+    <circle cx="-25" cy="-22" r="5" fill="#7D2614" />
+    <circle cx="32" cy="-18" r="5" fill="#7D2614" />
+    <circle cx="4" cy="-36" r="4" fill="#3B7A43" />
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="5" fill="#EDA85C">DUM BIRYANI &amp; PULAO</text>
+</svg>

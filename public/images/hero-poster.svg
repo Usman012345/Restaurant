@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <radialGradient id="heroGlow" cx="62%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#D49653" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#4A2D12" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0D0D0D" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="archStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDA85C" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#BA8449" stop-opacity="0.18" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#0D0D0D" />
+  <rect width="1600" height="900" fill="url(#heroGlow)" />
+  <g stroke="url(#archStroke)" stroke-width="1.5" fill="none">
+    <path d="M900 840 V350 C900 220 1020 155 1170 100 C1320 155 1440 220 1440 350 V840" />
+    <path d="M940 840 V370 C940 255 1045 198 1170 150 C1295 198 1400 255 1400 370 V840" stroke-opacity="0.55" />
+    <path d="M40 840 V390 C40 280 140 220 260 175 C380 220 480 280 480 390 V840" stroke-opacity="0.22" />
+  </g>
+  <g transform="translate(1170 465)">
+    <ellipse cx="0" cy="110" rx="220" ry="38" fill="#000000" fill-opacity="0.55" />
+    <path d="M-190 40 C-170 125 170 125 190 40 Z" fill="#2A1B10" stroke="#D49653" stroke-width="2.5" />
+    <ellipse cx="0" cy="40" rx="190" ry="44" fill="#3D2211" stroke="#EDA85C" stroke-width="2.5" />
+    <ellipse cx="0" cy="40" rx="164" ry="34" fill="#7D3216" />
+    <ellipse cx="-48" cy="36" rx="44" ry="15" fill="#B84B1F" fill-opacity="0.7" />
+    <ellipse cx="52" cy="44" rx="52" ry="16" fill="#A03F18" fill-opacity="0.75" />
+    <g stroke="#EDA85C" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55">
+      <path d="M-60 -20 C-75 -65 -35 -95 -55 -140" />
+      <path d="M0 -30 C-18 -80 22 -115 4 -165" />
+      <path d="M62 -18 C48 -62 84 -92 66 -136" />
+    </g>
+    <path d="M-212 36 C-228 24 -228 52 -192 56" stroke="#D49653" stroke-width="4" stroke-linecap="round" />
+    <path d="M212 36 C228 24 228 52 192 56" stroke="#D49653" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <g fill="#EDA85C" fill-opacity="0.35">
+    <circle cx="960" cy="240" r="2.5" />
+    <circle cx="1380" cy="270" r="2" />
+    <circle cx="1040" cy="610" r="2" />
+    <circle cx="820" cy="340" r="3" />
+    <circle cx="1480" cy="520" r="2.5" />
+  </g>
+</svg>

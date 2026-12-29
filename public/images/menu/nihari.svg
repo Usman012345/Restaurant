@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="mn" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#A84A1E" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#14110E" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#14110E" />
+  <rect width="800" height="600" fill="url(#mn)" />
+  <rect x="28" y="28" width="744" height="544" rx="22" stroke="#D49653" stroke-opacity="0.35" stroke-width="1.5" />
+  <g transform="translate(400 295)">
+    <path d="M-125 -35 C-155 40 -120 110 0 110 C120 110 155 40 125 -35 Z" fill="#3B2316" stroke="#D49653" stroke-width="2.5" />
+    <ellipse cx="0" cy="-35" rx="125" ry="30" fill="#782C12" stroke="#EDA85C" stroke-width="2.5" />
+    <ellipse cx="0" cy="-35" rx="88" ry="18" fill="#A6411B" />
+    <path d="M-40 -90 C-50 -122 -24 -140 -34 -168" stroke="#EDA85C" stroke-width="2" stroke-linecap="round" stroke-opacity="0.6" />
+    <path d="M22 -96 C12 -128 38 -148 26 -175" stroke="#EDA85C" stroke-width="2" stroke-linecap="round" stroke-opacity="0.6" />
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="5" fill="#EDA85C">NIHARI, KUNNA &amp; HALEEM</text>
+</svg>

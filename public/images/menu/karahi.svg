@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="mk" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#C75B2A" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#14110E" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#14110E" />
+  <rect width="800" height="600" fill="url(#mk)" />
+  <rect x="28" y="28" width="744" height="544" rx="22" stroke="#D49653" stroke-opacity="0.35" stroke-width="1.5" />
+  <g transform="translate(400 295)">
+    <path d="M-165 -5 C-145 95 145 95 165 -5 Z" fill="#261A12" stroke="#D49653" stroke-width="2.5" />
+    <ellipse cx="0" cy="-5" rx="165" ry="42" fill="#8C3618" stroke="#EDA85C" stroke-width="2.5" />
+    <ellipse cx="-35" cy="-8" rx="45" ry="14" fill="#BA4F20" />
+    <ellipse cx="48" cy="2" rx="42" ry="13" fill="#A63F18" />
+    <path d="M-185 -10 C-205 -22 -205 14 -165 14" stroke="#D49653" stroke-width="4" stroke-linecap="round" />
+    <path d="M185 -10 C205 -22 205 14 165 14" stroke="#D49653" stroke-width="4" stroke-linecap="round" />
+    <g stroke="#EDA85C" stroke-width="2" stroke-linecap="round" stroke-opacity="0.6">
+      <path d="M-40 -68 C-52 -102 -20 -122 -35 -155" />
+      <path d="M8 -76 C-5 -112 24 -132 10 -168" />
+      <path d="M52 -66 C42 -98 68 -118 55 -148" />
+    </g>
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="5" fill="#EDA85C">LAHORI KARAHI &amp; HANDI</text>
+</svg>

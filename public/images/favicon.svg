@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0D0D0D" />
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="#D49653" stroke-opacity="0.5" stroke-width="1.5" />
+  <path d="M16 50 V28 C16 18 24 13 32 9 C40 13 48 18 48 28 V50 Z" stroke="#D49653" stroke-width="2" fill="#D49653" fill-opacity="0.1" />
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="600" fill="#EDA85C">SD</text>
+</svg>

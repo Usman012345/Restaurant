@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="ms" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#D49653" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#14110E" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#14110E" />
+  <rect width="800" height="600" fill="url(#ms)" />
+  <rect x="28" y="28" width="744" height="544" rx="22" stroke="#D49653" stroke-opacity="0.35" stroke-width="1.5" />
+  <g transform="translate(400 285)" stroke="#EDA85C" stroke-width="2.2">
+    <ellipse cx="0" cy="48" rx="175" ry="44" fill="#23180F" />
+    <polygon points="-95,38 -35,-55 25,38" fill="#B56C27" fill-opacity="0.7" />
+    <polygon points="-15,44 48,-48 110,44" fill="#D49653" fill-opacity="0.75" />
+    <circle cx="-118" cy="46" r="24" fill="#2A4A2E" stroke="#5EA667" />
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="5" fill="#EDA85C">STARTERS &amp; CHAAT</text>
+</svg>
